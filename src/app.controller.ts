@@ -18,4 +18,8 @@ export class AppController {
   getAuth(): string {
     return this.appService.getAuth();
   }
+  @Get('config')
+  getConfig(): any {
+    return this.appService.getConfig();
+  }
 }

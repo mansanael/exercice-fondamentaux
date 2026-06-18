@@ -1,5 +1,5 @@
 import { Controller, Get, Param } from '@nestjs/common';
-import { CalculatorService } from './app.service';
+import { CalculatorService } from './calculator.service';
 
 @Controller()
 export class CalculatorController {
